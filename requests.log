@@ -1,0 +1,137 @@
+2026/04/17 12:28:10 浏览器已启动
+2026/04/17 12:28:10 正在打开: https://www.deepseek.com
+2026/04/17 12:28:10 进入监听状态，按 Ctrl+C 退出...
+2026/04/17 12:28:10 ========== 2026-04-17T12:28:10+08:00 ==========
+2026/04/17 12:28:10 URL: https://www.deepseek.com/
+2026/04/17 12:28:10 Method: GET
+2026/04/17 12:28:10 Status: 200
+2026/04/17 12:28:10 Request ID: 7DD45CC1615E09CCC1C854B164181E98
+2026/04/17 12:28:10 --- Request Headers ---
+2026/04/17 12:28:10 --- Response Headers ---
+2026/04/17 12:28:10 ==========================
+2026/04/17 12:28:10 
+2026/04/17 12:28:10 ========== 2026-04-17T12:28:10+08:00 ==========
+2026/04/17 12:28:10 URL: https://cdn.deepseek.com/logo.png?x-image-process=image%2Fresize%2Cw_828
+2026/04/17 12:28:10 Method: GET
+2026/04/17 12:28:10 Status: 200
+2026/04/17 12:28:10 Request ID: 1817389.29
+2026/04/17 12:28:10 --- Request Headers ---
+2026/04/17 12:28:10 --- Response Headers ---
+2026/04/17 12:28:10 ==========================
+2026/04/17 12:28:10 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://chat.deepseek.com/api/v0/ip_to_country_code
+2026/04/17 12:28:11 Method: GET
+2026/04/17 12:28:11 Status: 200
+2026/04/17 12:28:11 Request ID: 1817389.43
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://apm.volccdn.com/mars-web/apmplus/web/browser.cn.js?aid=0&globalName=apmPlus
+2026/04/17 12:28:11 Method: GET
+2026/04/17 12:28:11 Status: 200
+2026/04/17 12:28:11 Request ID: 1817389.45
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://apmplus.volces.com/settings/get/webpro?aid=1001531
+2026/04/17 12:28:11 Method: OPTIONS
+2026/04/17 12:28:11 Status: 204
+2026/04/17 12:28:11 Request ID: 822C0374B3EED564820A8FB1ED0C17E2
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://gator.volces.com/webid
+2026/04/17 12:28:11 Method: OPTIONS
+2026/04/17 12:28:11 Status: 200
+2026/04/17 12:28:11 Request ID: E4FC57A97C79F321DF8E774548C93708
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://apmplus.volces.com/settings/get/webpro?aid=1001531
+2026/04/17 12:28:11 Method: GET
+2026/04/17 12:28:11 Status: 200
+2026/04/17 12:28:11 Request ID: 1817389.46
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://gator.volces.com/webid
+2026/04/17 12:28:11 Method: POST
+2026/04/17 12:28:11 Status: 200
+2026/04/17 12:28:11 Request ID: 1817389.47
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Request Body ---
+2026/04/17 12:28:11 {"app_id":20006840,"url":"https://www.deepseek.com/","user_agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36","referer":"","user_unique_id":""}
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://gator.volces.com/list
+2026/04/17 12:28:11 Method: OPTIONS
+2026/04/17 12:28:11 Status: 200
+2026/04/17 12:28:11 Request ID: 97069AEA19CA475B8CB7843E6E0D7C9B
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:11 ========== 2026-04-17T12:28:11+08:00 ==========
+2026/04/17 12:28:11 URL: https://gator.volces.com/list
+2026/04/17 12:28:11 Method: POST
+2026/04/17 12:28:11 Status: 200
+2026/04/17 12:28:11 Request ID: 1817389.48
+2026/04/17 12:28:11 --- Request Headers ---
+2026/04/17 12:28:11 --- Request Body ---
+2026/04/17 12:28:11 [{"events":[{"event":"predefine_pageview","params":"{\"title\":\"DeepSeek | 深度求索\",\"url\":\"https://www.deepseek.com/\",\"url_path\":\"/\",\"time\":1776400091642,\"referrer\":\"\",\"$is_first_time\":\"true\",\"event_index\":1776400771274}","local_time_ms":1776400091642,"is_bav":0,"session_id":"5249dcaf-317a-48ea-9ac9-2e434dc17ecb"}],"user":{"user_unique_id":"7629580295456565772","web_id":"7629580295456565772"},"header":{"app_id":20006840,"os_name":"mac","os_version":"10_15_7","device_model":"Macintosh","language":"en","platform":"web","sdk_version":"5.2.1_tob","sdk_lib":"js","timezone":8,"tz_offset":-28800,"resolution":"1920x1200","browser":"Chrome","browser_version":"114.0.0.0","referrer":"","referrer_host":"","width":1920,"height":1200,"screen_width":1920,"screen_height":1200,"custom":"{\"commit_id\":\"\\\"ade89d21\\\"\",\"origin_referrer\":\"\",\"origin_referrer_host\":\"\"}"},"local_time":1776400091,"verbose":1}]
+2026/04/17 12:28:11 --- Response Headers ---
+2026/04/17 12:28:11 ==========================
+2026/04/17 12:28:11 
+2026/04/17 12:28:12 ========== 2026-04-17T12:28:12+08:00 ==========
+2026/04/17 12:28:12 URL: https://apmplus.volces.com/monitor_web/collect?did=92a6459b-e9d0-40d6-8ac5-2ca82a6a6d6b&sid=0cabf865-bd99-4b33-bbb3-bdeb190b9f54&release=&env=production&sname=APM_PLUS_WEB&sversion=2.10.1&soffset=91&biz_id=1001531&x_auth_token=f9d7e6c7fb7e40d4bb9c60a384c34cec
+2026/04/17 12:28:12 Method: OPTIONS
+2026/04/17 12:28:12 Status: 204
+2026/04/17 12:28:12 Request ID: 6193F4A2623075968AB8B9A487E13601
+2026/04/17 12:28:12 --- Request Headers ---
+2026/04/17 12:28:12 --- Response Headers ---
+2026/04/17 12:28:12 ==========================
+2026/04/17 12:28:12 
+2026/04/17 12:28:12 ========== 2026-04-17T12:28:12+08:00 ==========
+2026/04/17 12:28:12 URL: https://apmplus.volces.com/monitor_web/collect?did=92a6459b-e9d0-40d6-8ac5-2ca82a6a6d6b&sid=0cabf865-bd99-4b33-bbb3-bdeb190b9f54&release=&env=production&sname=APM_PLUS_WEB&sversion=2.10.1&soffset=91&biz_id=1001531&x_auth_token=f9d7e6c7fb7e40d4bb9c60a384c34cec
+2026/04/17 12:28:12 Method: POST
+2026/04/17 12:28:12 Status: 204
+2026/04/17 12:28:12 Request ID: 1817389.49
+2026/04/17 12:28:12 --- Request Headers ---
+2026/04/17 12:28:12 --- Request Body ---
+2026/04/17 12:28:12 {"ev_type":"batch","list":[{"ev_type":"pageview","payload":{"pid":"/","source":"init"},"common":{"aid":1001531,"user_id":"50d31dd3-c29e-4470-911a-c9eb442b8539","url":"https://www.deepseek.com/","timestamp":1776400091190,"pid":"/","view_id":"/_1776400091282","context":{},"network_type":"4g","sample_rate":1}}]}
+2026/04/17 12:28:12 --- Response Headers ---
+2026/04/17 12:28:12 ==========================
+2026/04/17 12:28:12 
+2026/04/17 12:29:11 ========== 2026-04-17T12:29:11+08:00 ==========
+2026/04/17 12:29:11 URL: https://gator.volces.com/list
+2026/04/17 12:29:11 Method: OPTIONS
+2026/04/17 12:29:11 Status: 200
+2026/04/17 12:29:11 Request ID: FAD9A8D670BD65DACBF574B9A78FB5B3
+2026/04/17 12:29:11 --- Request Headers ---
+2026/04/17 12:29:11 --- Response Headers ---
+2026/04/17 12:29:11 ==========================
+2026/04/17 12:29:11 
+2026/04/17 12:29:11 ========== 2026-04-17T12:29:11+08:00 ==========
+2026/04/17 12:29:11 URL: https://gator.volces.com/list
+2026/04/17 12:29:11 Method: POST
+2026/04/17 12:29:11 Status: 200
+2026/04/17 12:29:11 Request ID: 1817389.50
+2026/04/17 12:29:11 --- Request Headers ---
+2026/04/17 12:29:11 --- Request Body ---
+2026/04/17 12:29:11 [{"events":[{"event":"_be_active","params":"{\"start_time\":1776400091642,\"end_time\":1776400091642,\"url\":\"https://www.deepseek.com/\",\"referrer\":\"\",\"title\":\"DeepSeek | 深度求索\",\"event_index\":1776400771275}","local_time_ms":1776400151642,"is_bav":0,"session_id":"5249dcaf-317a-48ea-9ac9-2e434dc17ecb"}],"user":{"user_unique_id":"7629580295456565772","web_id":"7629580295456565772"},"header":{"app_id":20006840,"os_name":"mac","os_version":"10_15_7","device_model":"Macintosh","language":"en","platform":"web","sdk_version":"5.2.1_tob","sdk_lib":"js","timezone":8,"tz_offset":-28800,"resolution":"1920x1200","browser":"Chrome","browser_version":"114.0.0.0","referrer":"","referrer_host":"","width":1920,"height":1200,"screen_width":1920,"screen_height":1200,"custom":"{\"commit_id\":\"\\\"ade89d21\\\"\",\"origin_referrer\":\"\",\"origin_referrer_host\":\"\"}"},"local_time":1776400151,"verbose":1}]
+2026/04/17 12:29:11 --- Response Headers ---
+2026/04/17 12:29:11 ==========================
+2026/04/17 12:29:11 
